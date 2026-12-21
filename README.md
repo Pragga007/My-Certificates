@@ -16,7 +16,7 @@ Certifications and job simulations completed by **Pragga Barua**, a Computer Sci
 | 3 | GenAI Powered Data Analytics Job Simulation | Tata iQ (via Forage) | 2025 | [View PDF](TATA_GEN_AI_completion_certificate.pdf) | [Verify](https://www.theforage.com/simulations/tata/data-analytics-t3zr/completed) |
 | 4 | Data Analytics Job Simulation | Deloitte Australia (via Forage) | 2025 | [View PDF](Deloitte_completion_certificate.pdf) | [Verify](https://www.theforage.com/simulations/deloitte-au/data-analytics-s5zy/completed) |
 | 5 | Microsoft Learn Certificate | Microsoft | [Year] | [View PDF](ms_learn.pdf) | [Verify](https://learn.microsoft.com/api/achievements/share/en-us/PraggaBarua-7338/82E52P5W?sharingId=91138CA71121BC18) |
-| 6 | Introduction to MS Excel | Simplilearn | Dec 2026 | [View PDF]([Simplilearn_Introduction_to_MS_Excel.pdf](https://github.com/Pragga007/My-Certificates/blob/main/Introduction%20to%20MS%20Excel.pdf)) | Certificate code: 11176275 |
+| 6 | Introduction to MS Excel | Simplilearn | Dec 2026 | [View PDF]([Introduction_to_MS_Excel.pdf]) | Certificate code: 11176275 |
 ---
 
 ## 🔍 What I Did & Learned
